@@ -2,11 +2,13 @@
   "name": "kingandre-tools",
   "private": true,
   "type": "module",
-  "description": "Image resizing for the portfolio. Not used by the Netlify deploy, which publishes public/ as is.",
+  "description": "Image resizing and the model book PDF for the portfolio. Not used by the Netlify deploy, which publishes public/ as is.",
   "scripts": {
-    "images": "node resize-images.mjs"
+    "images": "node resize-images.mjs",
+    "book": "node build-book.mjs"
   },
   "dependencies": {
+    "pdf-lib": "1.17.1",
     "sharp": "0.33.5"
   }
 }
