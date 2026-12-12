@@ -25,21 +25,22 @@ const PROFILE = {
   ],
   base: ['Based in Kitchener, Ontario', 'Available across the Greater Toronto Area'],
   contact: ['a.moodley99@gmail.com', '647-916-6373', '@andremoodleyofficial'],
-  portrait: '9107.webp',
+  portrait: '9113.webp',
 };
 // The cover photo and the part of it to use (left, top, width, height in source pixels).
 const COVER = { file: '9106.webp', crop: { left: 290, top: 0, width: 720, height: 960 } };
 // [file, title]: same selection and order as the website.
 const PAGES = [
-  ['9105.webp', 'Garden atrium'], ['3517.jpg', 'Brickwork'], ['9100.webp', 'Steel grid'],
-  ['7923.jpg', 'The arcade'], ['9112.webp', 'From above'], ['3190.jpg', 'Spiral stair'],
-  ['3200.jpg', 'The lounge'], ['3391.jpg', 'Riverbank'], ['3251.jpg', 'Doorway'],
-  ['9102.webp', 'Industrial interior'], ['9103.webp', 'Red rock'], ['9110.webp', 'Night steps'],
-  ['7990.jpg', 'In motion'], ['3386.jpg', 'Sculpted wall'], ['9104.webp', 'Canalside close-up'],
-  ['9101.webp', 'Reclining portrait'], ['3303.jpg', 'By the water'],
-  ['9106.webp', 'Gallery wall'], ['9108.webp', 'The lobby'],
-  ['9109.webp', 'Grand staircase'], ['9107.webp', 'Stone steps'],
-  ['9111.webp', 'The terrace'],
+  // Selected work: dressed shots lead and recur through the casual ones
+  ['9109.webp', 'Grand staircase'], ['9107.webp', 'Stone steps'], ['9112.webp', 'From above'],
+  ['9106.webp', 'Gallery wall'], ['9108.webp', 'The lobby'], ['3517.jpg', 'Brickwork'],
+  ['9110.webp', 'Night steps'], ['9105.webp', 'Garden atrium'], ['9111.webp', 'The terrace'],
+  ['7923.jpg', 'The arcade'], ['9103.webp', 'Red rock'], ['3190.jpg', 'Spiral stair'],
+  ['3391.jpg', 'Riverbank'], ['9102.webp', 'Industrial interior'], ['9113.webp', 'Gallery sofa'],
+  ['3251.jpg', 'Doorway'], ['7990.jpg', 'In motion'],
+  // Off duty: casual
+  ['9104.webp', 'Canalside close-up'], ['9100.webp', 'Steel grid'], ['3200.jpg', 'The lounge'],
+  ['3386.jpg', 'Sculpted wall'], ['3303.jpg', 'By the water'], ['9101.webp', 'Reclining portrait'],
 ];
 
 const PAPER = rgb(0.970, 0.962, 0.948);
