@@ -1,0 +1,12 @@
+{
+  "name": "kingandre-tools",
+  "private": true,
+  "type": "module",
+  "description": "Image resizing for the portfolio. Not used by the Netlify deploy, which publishes public/ as is.",
+  "scripts": {
+    "images": "node resize-images.mjs"
+  },
+  "dependencies": {
+    "sharp": "0.33.5"
+  }
+}
