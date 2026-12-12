@@ -5,7 +5,8 @@
   "description": "Image resizing and the model book PDF for the portfolio. Not used by the Netlify deploy, which publishes public/ as is.",
   "scripts": {
     "images": "node resize-images.mjs",
-    "book": "node build-book.mjs"
+    "book": "node build-book.mjs",
+    "share": "node share-image.mjs"
   },
   "dependencies": {
     "pdf-lib": "1.17.1",
