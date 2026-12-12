@@ -32,7 +32,7 @@ const text = `
   <text x="64" y="436" class="s">Kitchener &amp; the Greater Toronto Area</text>
   <line x1="64" y1="492" x2="576" y2="492" stroke="#c8c6bd" stroke-width="1.5"/>
   <text x="64" y="532" class="t">6'2"  ·  WAIST 31  ·  SHOE 11.5</text>
-  <text x="64" y="568" class="k">KINGANDRE.NETLIFY.APP</text>
+  <text x="64" y="568" class="k">KINGONDRE.NETLIFY.APP</text>
 </svg>`;
 
 await sharp({ create: { width: W, height: H, channels: 3, background: '#f6f4ef' } })
