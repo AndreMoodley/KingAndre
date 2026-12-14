@@ -35,11 +35,11 @@ const PAGES = [
   ['9109.webp', 'Grand staircase'], ['9107.webp', 'Stone steps'], ['9112.webp', 'From above'],
   ['9106.webp', 'Gallery wall'], ['9108.webp', 'The lobby'], ['3517.jpg', 'Brickwork'],
   ['9110.webp', 'Night steps'], ['9105.webp', 'Garden atrium'], ['9111.webp', 'The terrace'],
-  ['7923.jpg', 'The arcade'], ['9103.webp', 'Red rock'], ['3190.jpg', 'Spiral stair'],
-  ['3391.jpg', 'Riverbank'], ['9102.webp', 'Industrial interior'], ['9113.webp', 'Gallery sofa'],
-  ['3251.jpg', 'Doorway'], ['7990.jpg', 'In motion'],
+  ['7923.jpg', 'The arcade'], ['9103.webp', 'Red rock'], ['9115.webp', 'Under the tree'],
+  ['3200.jpg', 'The lounge'], ['9114.webp', 'Winter lights'], ['9113.webp', 'Gallery sofa'],
+  ['3251.jpg', 'Doorway'],
   // Off duty: casual
-  ['9104.webp', 'Canalside close-up'], ['9100.webp', 'Steel grid'], ['3200.jpg', 'The lounge'],
+  ['9104.webp', 'Canalside close-up'], ['9100.webp', 'Steel grid'], ['7990.jpg', 'In motion'],
   ['3386.jpg', 'Sculpted wall'], ['3303.jpg', 'By the water'], ['9101.webp', 'Reclining portrait'],
 ];
 
