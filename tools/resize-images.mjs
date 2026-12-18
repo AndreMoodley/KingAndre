@@ -11,9 +11,10 @@ import { mkdir } from 'node:fs/promises';
 import { join, parse } from 'node:path';
 
 const used = [
-  '3200.jpg', '3251.jpg', '3303.jpg', '3386.jpg', '3517.jpg', '7923.jpg', '7990.jpg',
-  '9100.webp', '9101.webp', '9103.webp', '9104.webp', '9105.webp', '9106.webp', '9107.webp',
-  '9108.webp', '9109.webp', '9110.webp', '9111.webp', '9112.webp', '9113.webp', '9114.webp', '9115.webp',
+  '3251.jpg', '3303.jpg', '3386.jpg', '7923.jpg', '7990.jpg',
+  '9100.webp', '9101.webp', '9104.webp', '9105.webp', '9106.webp', '9107.webp',
+  '9108.webp', '9109.webp', '9110.webp', '9111.webp', '9112.webp', '9113.webp', '9114.webp',
+  '9116.webp', '9117.webp', '9118.webp', '9119.webp',
 ];
 
 const dir = new URL('../public/images/', import.meta.url).pathname.replace(/^\/([A-Za-z]:)/, '$1');

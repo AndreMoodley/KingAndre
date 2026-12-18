@@ -32,15 +32,16 @@ const COVER = { file: '9106.webp', crop: { left: 290, top: 0, width: 720, height
 // [file, title]: same selection and order as the website.
 const PAGES = [
   // Selected work: dressed shots lead and recur through the casual ones
-  ['9109.webp', 'Grand staircase'], ['9107.webp', 'Stone steps'], ['9112.webp', 'From above'],
-  ['9106.webp', 'Gallery wall'], ['9108.webp', 'The lobby'], ['3517.jpg', 'Brickwork'],
-  ['9110.webp', 'Night steps'], ['9105.webp', 'Garden atrium'], ['9111.webp', 'The terrace'],
-  ['7923.jpg', 'The arcade'], ['9103.webp', 'Red rock'], ['9115.webp', 'Under the tree'],
-  ['3200.jpg', 'The lounge'], ['9114.webp', 'Winter lights'], ['9113.webp', 'Gallery sofa'],
-  ['3251.jpg', 'Doorway'],
+  ['9116.webp', 'Bell tower'], ['9117.webp', 'Stone walls'], ['9118.webp', 'The dome'],
+  ['9108.webp', 'The lobby'], ['9105.webp', 'Garden atrium'], ['9110.webp', 'Night steps'],
+  ['7923.jpg', 'The arcade'], ['9111.webp', 'The terrace'], ['9119.webp', 'Golden hour'],
+  ['9109.webp', 'Grand staircase'], ['9107.webp', 'Stone steps'], ['3251.jpg', 'Doorway'],
+  ['9106.webp', 'Gallery wall'], ['9114.webp', 'Winter lights'], ['9113.webp', 'Gallery sofa'],
+  ['9112.webp', 'From above'],
   // Off duty: casual
-  ['9104.webp', 'Canalside close-up'], ['9100.webp', 'Steel grid'], ['7990.jpg', 'In motion'],
-  ['3386.jpg', 'Sculpted wall'], ['3303.jpg', 'By the water'], ['9101.webp', 'Reclining portrait'],
+  ['9104.webp', 'Canalside close-up'], ['9100.webp', 'Steel grid'],
+  ['7990.jpg', 'In motion'], ['3386.jpg', 'Sculpted wall'], ['3303.jpg', 'By the water'],
+  ['9101.webp', 'Reclining portrait'],
 ];
 
 const PAPER = rgb(0.970, 0.962, 0.948);
